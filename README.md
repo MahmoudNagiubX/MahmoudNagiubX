@@ -20,7 +20,7 @@ I like taking an idea past the notebook: training or choosing a model, building 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/profile-banner.webp" alt="Mahmoud Nagiub, Software Engineering student. A four-legged robot being wired up beside a laptop." width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/banner.webp" alt="INNO Campus Guide Robot banner" width="100%" /></a>
 
 ### INNO Campus Guide Robot
 

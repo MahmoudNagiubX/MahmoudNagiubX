@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="Mahmoud Nagiub, Software Engineering student building AI systems, from models to robots and apps" width="100%" />
+<img src="assets/profile-banner.webp" alt="Mahmoud Nagiub, Software Engineering student. A four-legged robot being wired up beside a laptop." width="100%" />
 
 <a href="https://drive.google.com/file/d/1yPzNHgfFBomMX2AqVchLHCYkBuQ_oyhK/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1F2A44?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 <a href="https://www.linkedin.com/in/mahmoudnagiubb/"><img src="https://img.shields.io/badge/LinkedIn-1F2A44?style=for-the-badge" alt="LinkedIn" /></a>
@@ -20,7 +20,7 @@ I like taking an idea past the notebook: training or choosing a model, building 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/banner.webp" alt="INNO Campus Guide Robot banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/profile-banner.webp" alt="Mahmoud Nagiub, Software Engineering student. A four-legged robot being wired up beside a laptop." width="100%" /></a>
 
 ### INNO Campus Guide Robot
 

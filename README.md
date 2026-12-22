@@ -1,172 +1,127 @@
 <div align="center">
 
-# 👋 Mahmoud Nagiub
+<img src="assets/banner.webp" alt="Mahmoud Nagiub, Software Engineering student building AI systems, from models to robots and apps" width="100%" />
 
-### Software Engineering Student · Aspiring AI Engineer
+# Mahmoud Nagiub
 
-**Building end to end AI software — from models and data to APIs, interfaces, testing, and deployment.**
+**Software Engineering student building AI systems, from models to robots and apps.**
 
-`RAG & LLM Applications` · `Computer Vision` · `Machine Learning & Deep Learning` · `FastAPI & Backend Systems`
-
-### [📄 Resume](https://drive.google.com/file/d/1yPzNHgfFBomMX2AqVchLHCYkBuQ_oyhK/view?usp=sharing) · [💼 LinkedIn](https://www.linkedin.com/in/mahmoudnagiubb/) · [✉️ Email](mailto:mahmoud.nagib09@gmail.com)
+<a href="https://drive.google.com/file/d/1yPzNHgfFBomMX2AqVchLHCYkBuQ_oyhK/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1F2A44?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/mahmoudnagiubb/"><img src="https://img.shields.io/badge/LinkedIn-1F2A44?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:mahmoud.nagib09@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
----
+## About me
 
-## 👨‍💻 About Me
+I study Software Engineering at the **Egyptian Chinese University**, with a 3.87 / 4.00 GPA, and graduate in June 2028. I lead the AI team at the **INNOVATRONICS ECU Research Club**.
 
-I'm a **Computer Software Engineering student at the Egyptian Chinese University** with a **3.87 / 4.00 GPA**, graduating in **June 2028**, and the **AI Team Lead at INNOVATRONICS ECU Research Club**.
+I like taking an idea past the notebook: training or choosing a model, building the API and the app around it, testing it, and getting it onto real hardware or a live site.
 
-My main interests are **RAG and LLM applications, computer vision, machine learning and deep learning, and backend engineering**. I enjoy taking ideas beyond notebooks and turning them into tested, usable products with APIs, databases, Docker, and deployment.
-
----
-
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot">
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/Screenshot_20260504_171651_LinkedIn.jpg" width="100%" alt="INNO Intelligent Campus Guide Robot" />
-</a>
+<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/banner.webp" alt="INNO Campus Guide Robot banner" width="100%" /></a>
 
-### 🤖 INNO — Intelligent Campus Guide Robot
+### INNO Campus Guide Robot
 
-A bilingual, voice-first campus robot using wake-word detection, streaming STT, grounded RAG, TTS, session handling, and validated navigation commands on Raspberry Pi.
+A robot that answers spoken questions about the campus in English and Arabic, and can send people to the right room. The INNOVATRONICS team won 1st place overall at the Made in ECU Competition.
 
-`Python` `RAG` `Voice AI` `SQLite/FTS5` `Raspberry Pi` `MQTT`
+`Python` `Raspberry Pi` `RAG` `Voice AI`
 
-**1st Place Overall — Made in ECU Competition**
-
-[View repository →](https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot)
+[Repository](https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://mahmoudnagiubx-geoweather.hf.space/">
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin/main/docs/images/geoweather-landing-page.png" width="100%" alt="Geo Weather Smart City Dashboard" />
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin/main/docs/images/geoweather-rain-dashboard.png" width="100%" alt="Geo Weather Smart City Dashboard" />
-</a>
+<a href="https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Nutrition-Scale/main/docs/images/banner.webp" alt="Smart Nutrition Scale banner" width="100%" /></a>
 
-### 🌦️ Geo Weather — Smart City Dashboard
+### Smart Nutrition Scale
 
-A deployed geospatial AI application for weather impact, urban heat risk, and emergency mobility in Nasr City, Cairo, with routing, explainability, APIs, and an interactive map.
+A kitchen scale, a camera and a phone app that weigh each food on the plate and add up its nutrition.
 
-`FastAPI` `React` `TypeScript` `MapLibre` `GeoPandas` `Docker`
+`Flutter` `FastAPI` `YOLO` `ESP32`
 
-**146 backend tests · 43 frontend tests · Passing production build**
-
-[Live demo →](https://mahmoudnagiubx-geoweather.hf.space/) · [Repository →](https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin)
+[Repository](https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Smart-Life-Planner">
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Life-Planner/main/docs/Cover.png" width="100%" alt="Smart Life Planner mobile application" />
-</a>
+<a href="https://github.com/MahmoudNagiubX/MDDS-2.0"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/MDDS-2.0/main/docs/images/banner.webp" alt="MDDS 2.0 banner" width="100%" /></a>
 
-### 🌌 Smart Life Planner
+### MDDS 2.0
 
-A Flutter + FastAPI personal planning app combining tasks, notes, habits, focus sessions, reminders, voice capture, authentication, and rule-based daily planning.
+A research prototype that screens for heart disease, diabetes, kidney disease and brain tumours, then explains each result. Not a medical device.
 
-`Flutter` `FastAPI` `PostgreSQL` `Riverpod` `Groq` `Whisper`
+`React` `Flask` `CatBoost` `PyTorch`
 
-[View repository →](https://github.com/MahmoudNagiubX/Smart-Life-Planner)
+[Models](https://github.com/MahmoudNagiubX/MDDS-2.0/releases/tag/models-v2.0.0) · [Repository](https://github.com/MahmoudNagiubX/MDDS-2.0)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Multi-Disease-Detection-System">
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Multi-Disease-Detection-System/main/Images/Project Image.png" width="100%" alt="Multi-Disease Detection System" />
-  <img src="https://raw.githubusercontent.com/MahmoudNagiubX/Multi-Disease-Detection-System/main/Images/Brain Image.png" width="100%" alt="Multi-Disease Detection System" />
-</a>
+<a href="https://github.com/MahmoudNagiubX/GradTrack"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/GradTrack/main/docs/assets/readme/banner.webp" alt="GradTrack banner" width="100%" /></a>
 
-### 🩺 Multi-Disease Detection System
+### GradTrack
 
-An educational medical-AI prototype combining cardiovascular risk estimation, brain MRI classification, authenticated Flask workflows, history, PDF reports, and a contextual LLM assistant.
+A shared workspace for graduation project teams and their supervisors. Built by a team of four, with me as product owner.
 
-`Python` `Flask` `scikit-learn` `TensorFlow` `SQLite` `Groq`
+`React` `Flutter` `FastAPI` `PostgreSQL`
 
-<sub>Educational prototype · Not a clinical diagnostic tool</sub>
+[Live app](https://gradtrack-web.onrender.com) · [Repository](https://github.com/MahmoudNagiubX/GradTrack)
 
-[View repository →](https://github.com/MahmoudNagiubX/Multi-Disease-Detection-System)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/MahmoudNagiubX/Smart-Life-Planner"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Life-Planner/main/docs/images/banner.webp" alt="Smart Life Planner banner" width="100%" /></a>
+
+### Smart Life Planner
+
+A mobile app that plans the day around tasks, habits, focus time and prayer times, in English and Arabic.
+
+`Flutter` `FastAPI` `PostgreSQL` `Riverpod`
+
+[Repository](https://github.com/MahmoudNagiubX/Smart-Life-Planner)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin/main/docs/images/banner.webp" alt="Geo Weather banner" width="100%" /></a>
+
+### Geo Weather
+
+A map of Nasr City, Cairo, that shows which areas are more exposed to rain and heat, and compares emergency routes.
+
+`React` `MapLibre` `FastAPI` `scikit-learn`
+
+[Repository](https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin)
 
 </td>
 </tr>
 </table>
 
----
+## What I work with
 
-## 🧰 Technical Focus
+| Area | Tools |
+|---|---|
+| **AI and data** | Python, PyTorch, scikit-learn, CatBoost, OpenCV, retrieval (RAG), speech recognition and text to speech |
+| **Backend** | FastAPI, Flask, PostgreSQL, SQLite, pytest |
+| **Apps** | Flutter, React, TypeScript |
+| **Systems** | Docker, GitHub Actions, Linux, Raspberry Pi, ESP32 |
 
-<table>
-<tr>
-<td width="33%" valign="top">
+## More projects
 
-### 🧠 AI & ML
-
-Python · scikit-learn · TensorFlow · PyTorch · RAG · LLM Integration · Computer Vision · NLP · Voice AI
-
-</td>
-<td width="33%" valign="top">
-
-### ⚙️ Backend & Data
-
-FastAPI · Flask · REST APIs · PostgreSQL · SQLite · Authentication · pytest
-
-</td>
-<td width="33%" valign="top">
-
-### 🚀 Product & Systems
-
-Docker · Linux · GitHub Actions · Flutter · React · Raspberry Pi
-
-</td>
-</tr>
-</table>
-
----
-
-## 🔧 How I Build
-
-- **End to end:** data and models → APIs → databases → interfaces → deployment.
-- **Reliably:** validation, automated tests, fallbacks, health checks, and clear failure states.
-- **Grounded:** structured data and retrieval before unsupported generation.
-
----
-
-## 🎮 Other Projects
-
-- **[Super Mango Game](https://github.com/MahmoudNagiubX/Super-Mango-Game)** — modular C++/raylib platformer with entity systems, state management, collision handling, and resource ownership.
-- **[Space Invaders Game](https://github.com/MahmoudNagiubX/Space-Invaders-Game)** — real-time C++ OOP game with destructible shields, persistent high scores, and a packaged Windows release workflow.
-
----
-
-## 🟡 Contribution Arcade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
-
----
-
-<div align="center">
-
-### Let's build something useful.
-
-<strong><a href="https://drive.google.com/file/d/1yPzNHgfFBomMX2AqVchLHCYkBuQ_oyhK/view?usp=sharing">Resume</a></strong>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/mahmoudnagiubb/">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="mailto:mahmoud.nagib09@gmail.com">Email</a>
-
-</div>
+| Project | What it is |
+|---|---|
+| [Super Mango](https://github.com/MahmoudNagiubX/Super-Mango-Game) | A 2D platform game in C++ and raylib, with a [Windows download](https://github.com/MahmoudNagiubX/Super-Mango-Game/releases/tag/v1.0.0) |
+| [Space Invaders](https://github.com/MahmoudNagiubX/Space-Invaders-Game) | An arcade game in object-oriented C++ |
+| [Admission Robot Brain](https://github.com/MahmoudNagiubX/Admission-Robot-Brain) | Guides students through a 39-field registration form in Arabic and English |
+| [Titanic Survival Analysis](https://github.com/MahmoudNagiubX/Titanic-Survival-Analysis) | Exploring who survived, and why, with Python |
+| [Automobiles Analysis](https://github.com/MahmoudNagiubX/Automobiles-Analysis) | Car prices and performance in SQL, with a [Power BI dashboard](https://github.com/MahmoudNagiubX/Automobiles-Dashboard) |

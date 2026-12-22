@@ -2,10 +2,6 @@
 
 <img src="assets/banner.webp" alt="Mahmoud Nagiub, Software Engineering student building AI systems, from models to robots and apps" width="100%" />
 
-# Mahmoud Nagiub
-
-**Software Engineering student building AI systems, from models to robots and apps.**
-
 <a href="https://drive.google.com/file/d/1yPzNHgfFBomMX2AqVchLHCYkBuQ_oyhK/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1F2A44?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 <a href="https://www.linkedin.com/in/mahmoudnagiubb/"><img src="https://img.shields.io/badge/LinkedIn-1F2A44?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:mahmoud.nagib09@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -125,3 +121,13 @@ A map of Nasr City, Cairo, that shows which areas are more exposed to rain and h
 | [Admission Robot Brain](https://github.com/MahmoudNagiubX/Admission-Robot-Brain) | Guides students through a 39-field registration form in Arabic and English |
 | [Titanic Survival Analysis](https://github.com/MahmoudNagiubX/Titanic-Survival-Analysis) | Exploring who survived, and why, with Python |
 | [Automobiles Analysis](https://github.com/MahmoudNagiubX/Automobiles-Analysis) | Car prices and performance in SQL, with a [Power BI dashboard](https://github.com/MahmoudNagiubX/Automobiles-Dashboard) |
+
+## My contributions, eaten by Pac-Man
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph.svg">
+    <img alt="Animated Pac-Man eating through the GitHub contribution graph" src="https://raw.githubusercontent.com/MahmoudNagiubX/MahmoudNagiubX/output/pacman-contribution-graph.svg">
+  </picture>
+</p>

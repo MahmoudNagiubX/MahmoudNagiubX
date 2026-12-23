@@ -14,90 +14,91 @@ I study Software Engineering at the **Egyptian Chinese University**, with a 3.87
 
 I like taking an idea past the notebook: training or choosing a model, building the API and the app around it, testing it, and getting it onto real hardware or a live site.
 
-## Featured projects
+## Strongest projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/banner.webp" alt="INNO Campus Guide Robot banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot/main/docs/assets/banner.webp" alt="INNO Campus Guide Robot" width="100%" /></a>
 
-### INNO Campus Guide Robot
-
-A robot that answers spoken questions about the campus in English and Arabic, and can send people to the right room. The INNOVATRONICS team won 1st place overall at the Made in ECU Competition.
+**1st place overall, Made in ECU Competition, with the INNOVATRONICS team.** A robot that answers spoken questions about the campus in English and Arabic, and can send people to the right room.
 
 `Python` `Raspberry Pi` `RAG` `Voice AI`
 
 [Repository](https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Nutrition-Scale/main/docs/images/banner.webp" alt="Smart Nutrition Scale banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Spidertronic"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Spidertronic/main/docs/images/banner.webp" alt="Spidertronic" width="100%" /></a>
 
-### Smart Nutrition Scale
+**A 3D-printed robot with four legs and eight servos.** It opens its own Wi-Fi, so you drive it from a web page on your phone. It stands, waves and dances.
 
-A kitchen scale, a camera and a phone app that weigh each food on the plate and add up its nutrition.
+`ESP32-C3` `C++` `KiCad` `Fusion`
 
-`Flutter` `FastAPI` `YOLO` `ESP32`
+[See it move](https://github.com/MahmoudNagiubX/Spidertronic#see-it-move) · [Repository](https://github.com/MahmoudNagiubX/Spidertronic)
 
-[Repository](https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale)
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/MahmoudNagiubX/MedGuard"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/MedGuard/main/docs/images/banner.webp" alt="MedGuard" width="100%" /></a>
+
+**Finalist, 2026 IEEE SSCS Arduino Contest.** A medicine box that sounds an alarm, lights the drawer to open and warns you about the wrong one. A student prototype, not a medical device.
+
+`ESP32` `Arduino` `C++` `OLED`
+
+[The contest](https://github.com/MahmoudNagiubX/MedGuard#the-contest) · [Repository](https://github.com/MahmoudNagiubX/MedGuard)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/MDDS-2.0"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/MDDS-2.0/main/docs/images/banner.webp" alt="MDDS 2.0 banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Nutrition-Scale/main/docs/images/banner.webp" alt="Smart Nutrition Scale" width="100%" /></a>
 
-### MDDS 2.0
+**A kitchen scale with a camera and a phone app.** Weigh each food, confirm what the camera suggests, and the app adds up the nutrition.
 
-A research prototype that screens for heart disease, diabetes, kidney disease and brain tumours, then explains each result. Not a medical device.
+`Flutter` `FastAPI` `YOLO` `ESP32`
+
+[Android demo](https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale/releases/tag/v0.9.1) · [Repository](https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/MahmoudNagiubX/MDDS-2.0"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/MDDS-2.0/main/docs/images/banner.webp" alt="MDDS 2.0" width="100%" /></a>
+
+**Five trained models that screen for four diseases.** It covers heart disease, diabetes, kidney disease and brain tumours, and explains each result. A research prototype, not a medical device.
 
 `React` `Flask` `CatBoost` `PyTorch`
 
 [Models](https://github.com/MahmoudNagiubX/MDDS-2.0/releases/tag/models-v2.0.0) · [Repository](https://github.com/MahmoudNagiubX/MDDS-2.0)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/GradTrack"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/GradTrack/main/docs/assets/readme/banner.webp" alt="GradTrack banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/GradTrack"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/GradTrack/main/docs/assets/readme/banner.webp" alt="GradTrack" width="100%" /></a>
 
-### GradTrack
-
-A shared workspace for graduation project teams and their supervisors. Built by a team of four, with me as product owner.
+**Graduation projects, from proposal to final review.** A shared workspace for student teams and supervisors. Built by a team of four, with me as product owner.
 
 `React` `Flutter` `FastAPI` `PostgreSQL`
 
 [Live app](https://gradtrack-web.onrender.com) · [Repository](https://github.com/MahmoudNagiubX/GradTrack)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MahmoudNagiubX/Smart-Life-Planner"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Life-Planner/main/docs/images/banner.webp" alt="Smart Life Planner banner" width="100%" /></a>
+<a href="https://github.com/MahmoudNagiubX/Smart-Life-Planner"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Smart-Life-Planner/main/docs/images/banner.webp" alt="Smart Life Planner" width="100%" /></a>
 
-### Smart Life Planner
-
-A mobile app that plans the day around tasks, habits, focus time and prayer times, in English and Arabic.
+**A mobile app that plans your day.** It brings tasks, habits, focus time and prayer times together, in English and Arabic.
 
 `Flutter` `FastAPI` `PostgreSQL` `Riverpod`
 
 [Repository](https://github.com/MahmoudNagiubX/Smart-Life-Planner)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin"><img src="https://raw.githubusercontent.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin/main/docs/images/banner.webp" alt="Geo Weather banner" width="100%" /></a>
-
-### Geo Weather
-
-A map of Nasr City, Cairo, that shows which areas are more exposed to rain and heat, and compares emergency routes.
-
-`React` `MapLibre` `FastAPI` `scikit-learn`
-
-[Repository](https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin)
 
 </td>
 </tr>
@@ -110,12 +111,15 @@ A map of Nasr City, Cairo, that shows which areas are more exposed to rain and h
 | **AI and data** | Python, PyTorch, scikit-learn, CatBoost, OpenCV, retrieval (RAG), speech recognition and text to speech |
 | **Backend** | FastAPI, Flask, PostgreSQL, SQLite, pytest |
 | **Apps** | Flutter, React, TypeScript |
-| **Systems** | Docker, GitHub Actions, Linux, Raspberry Pi, ESP32 |
+| **Hardware** | ESP32, Raspberry Pi, Arduino, KiCad, Fusion, Verilog |
+| **Systems** | Docker, GitHub Actions, Linux |
 
 ## More projects
 
 | Project | What it is |
 |---|---|
+| [4-Bit ALU](https://github.com/MahmoudNagiubX/4-Bit-ALU) | The calculating part of a processor, wired by hand from logic chips on five breadboards, with a Verilog model |
+| [Geo Weather](https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin) | A map of rain and heat risk for 411 zones of Nasr City, Cairo, with safer routes |
 | [Super Mango](https://github.com/MahmoudNagiubX/Super-Mango-Game) | A 2D platform game in C++ and raylib, with a [Windows download](https://github.com/MahmoudNagiubX/Super-Mango-Game/releases/tag/v1.0.0) |
 | [Space Invaders](https://github.com/MahmoudNagiubX/Space-Invaders-Game) | An arcade game in object-oriented C++ |
 | [Admission Robot Brain](https://github.com/MahmoudNagiubX/Admission-Robot-Brain) | Guides students through a 39-field registration form in Arabic and English |

@@ -153,8 +153,10 @@ def card_frame(accent, dark, scene, name, tag, dur, label):
 
 def wide_frame(accent, dark, scene, name, tag, dur, label):
     s = S(theme(accent, dark), dur)
-    s.add(s.text(56, 160, name[0], 56, 700, sp=-1.4), s.text(56, 222, name[1], 56, 700, sp=-1.4))
+    top = 222 - 62 * (len(name) - 1) - (18 if len(name) == 1 else 0)
+    for i, n in enumerate(name):
+        s.add(s.text(56, top + i * 62, n, 56, 700, sp=-1.4))
     for i, l in enumerate(tag):
-        s.add(s.text(56, 272 + i * 32, l, 24, 400, s.t["mute"]))
+        s.add(s.text(56, top + 62 * len(name) - 12 + i * 32, l, 24, 400, s.t["mute"]))
     s.add(s.g(scene(s), x=540, y=18, s=1.36))
     return svg(s, 1280, 390, label)

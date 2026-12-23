@@ -31,6 +31,19 @@ I like taking an idea past the notebook: training or choosing a model, building 
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/MahmoudNagiubX/SirenGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/animated/sirengrid-dark.svg" /><img src="assets/animated/sirengrid-light.svg" alt="SirenGrid. A citizen asks for an ambulance on a phone, an operator approves plan A, and the ambulance drives along the route to them." width="100%" /></picture></a>
+
+**Emergency response for Cairo, built with the Code Titans team for IMPACT ECU 2026.** Citizens ask for help from a mobile app. Operators compare ambulance and fire plans on a live map, and a person approves every critical step. A prototype with simulated units.
+
+`React` `Flutter` `FastAPI` `MapLibre`
+
+[Screenshots](https://github.com/MahmoudNagiubX/SirenGrid#screenshots) · [Repository](https://github.com/MahmoudNagiubX/SirenGrid)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/MahmoudNagiubX/Spidertronic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/animated/spidertronic-dark.svg" /><img src="assets/animated/spidertronic-light.svg" alt="Spidertronic. A phone sends a drive command over Wi-Fi and the four-legged robot steps along." width="100%" /></picture></a>

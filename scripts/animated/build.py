@@ -6,6 +6,7 @@ O = sys.argv[1] if len(sys.argv) > 1 else "/home/user/art/out"
 R = {
  "Intelligent-Campus-Guide-Robot": (sc.inno, "#B4501A", 10, "guide", [("Listens", "Wakes on “Hey INNO”"), ("Answers aloud", "From the university's data"), ("Leads the way", "To known places only")], "A visitor asks INNO where the library is. The robot answers aloud and rolls towards it."),
  "Spidertronic": (sc.spider, "#0F766E", 9, "drive", [("Tap a direction", "On the robot's own page"), ("Over Wi-Fi", "No app and no internet"), ("Eight servos move", "Two in each leg")], "A phone sends a drive command over Wi-Fi and the four-legged robot steps along."),
+ "SirenGrid": (sc.siren, "#395886", 11, "response", [("A citizen taps", "The app sends the location"), ("An operator approves", "Nothing moves without a person"), ("Help is on the way", "Both sides see the same ETA")], "A citizen asks for an ambulance on a phone, an operator approves plan A, and the ambulance drives along the route to them."),
  "MedGuard": (sc.medguard, "#BE1820", 10, "reminder", [("The alarm sounds", "At the time you set"), ("One drawer lights", "Green for the right one"), ("The count is saved", "Even through a power cut")], "At 08:00 the alarm sounds, drawer 2 blinks green and opens, and the new count is saved."),
  "4-Bit-ALU": (sc.alu, "#4338CA", 12, "calculate", [("9 + 5", "The adder gives 14"), ("9 − 5", "B is inverted, 1 added"), ("9 AND 5", "Bits set in both")], "Switches set A to 9 and B to 5. The chips work out 14, 4 and 1, and the red displays show each answer."),
  "Smart-Nutrition-Scale": (sc.scale, "#A3142B", 10, "weigh", [("Weigh it", "Waits for a steady reading"), ("Confirm it", "The camera only suggests"), ("Log it", "Nutrition for that weight")], "An apple lands on the scale, which settles at 152 grams. The app asks if it is an apple, then fills in the nutrition."),
@@ -26,6 +27,7 @@ R = {
 CARD = {"Intelligent-Campus-Guide-Robot": (("INNO Campus", "Guide Robot"), ("A robot that hears a question,", "answers and leads the way.")),
  "Spidertronic": ("Spidertronic", "A four-legged robot you drive from your phone"), "MedGuard": ("MedGuard", "A medicine box that lights the right drawer"),
  "Smart-Nutrition-Scale": ("Smart Nutrition Scale", "Weigh it, confirm it, see its nutrition"), "MDDS-2.0": ("MDDS 2.0", "Health screening that explains itself"),
+ "SirenGrid": (("SirenGrid",), ("From one tap to an ambulance", "on its way.")),
  "GradTrack": ("GradTrack", "Graduation projects, from proposal to final"), "Smart-Life-Planner": ("Smart Life Planner", "Tasks, habits and prayer times in one plan")}
 
 

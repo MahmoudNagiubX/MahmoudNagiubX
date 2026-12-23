@@ -67,6 +67,49 @@ def spider(s):
     return o
 
 
+def siren(s):
+    """A citizen taps for help, an operator approves, and the ambulance drives over."""
+    t = s.t
+    red = "#ef233c"
+    # map with tilted streets
+    o = f'<clipPath id="sgm"><rect x="146" y="8" width="366" height="244" rx="14"/></clipPath>' + s.rect(146, 8, 366, 244, 14, t["panel"], t["line"])
+    st = "".join(f"M{146} {y}L{512} {y-34}" for y in (62, 104, 146, 188, 230, 272)) + "".join(f"M{x} 262L{x-24} 0" for x in (182, 232, 282, 332, 382, 432, 482, 532))
+    big = "M146 188L512 154M382 262L358 0"
+    m = s.path(st, t["line"], 5) + s.path(big, t["soft"], 13)
+    way = "M196 232L387 214L376 156L460 147"
+    m += s.path(way, t["panel"], 11) + s.path(way, t["soft"], 6) + s.draw(way, 58, 68, t["ac"], 6)
+    # the person who asked
+    ring = s.a({"0": "transform:scale(.6);opacity:.8", "100": "transform:scale(2.6);opacity:0"}, 2, "ease-out")
+    m += s.g(s.g(s.circ(0, 0, 14, "none", red, 3), ring, extra='opacity="0"') + s.circ(0, 0, 11, red, "#ffffff", 3), s.show(17, 97), 460, 147)
+    # ambulance
+    lamp = s.a({"0,49": "opacity:1", "50,100": "opacity:.15"}, .7)
+    am = s.path("M-25 9V-9Q-25-14-20-14H9V-14H15L26-1V9Z", "#1b1f24", 2, "#ffffff") + s.path("M12-9H15L21-1H12Z", None, 0, "#8fb3d9")
+    am += s.path("M-25 3H26", red, 3) + s.path("M-9-10V-1M-13.5-5.5H-4.5", red, 3.4) + s.circ(-14, 10, 5.5, "#1b1f24", "#ffffff", 1.6) + s.circ(14, 10, 5.5, "#1b1f24", "#ffffff", 1.6)
+    am += s.rect(-4, -19, 6, 5, 1.5, red, cls=lamp) + s.rect(3, -19, 6, 5, 1.5, "#3b82f6")
+    m += s.follow(am, way, 66, 90)
+    o += f'<g clip-path="url(#sgm)">{m}</g>'
+    # phone
+    o += s.rect(8, 8, 122, 244, 18, t["deep"], t["obj2"], 2) + s.rect(15, 16, 108, 228, 12, t["panel"])
+    o += s.path("M15 28a12 12 0 0 1 12-12H111a12 12 0 0 1 12 12V66H15Z", None, 0, red) + s.text(69, 47, "Need help?", 15, 700, "#ffffff", "middle")
+    ic = ("M-7-2H7M0-9V5", "M0-10Q9-1 5 5Q0 10-5 5Q-8 0-3-4Q-1-1 0-10Z", "M0-9L8-6V0Q7 6 0 9Q-7 6-8 0V-6Z", "M-7 6H7M-5 6V-1a5 5 0 0 1 10 0V6")
+    for i, d in enumerate(ic):
+        x, y = 43 + (i % 2) * 52, 95 + (i // 2) * 48
+        o += s.g(s.rect(-22, -20, 44, 40, 9, t["soft"] if i else red) + s.path(d, "#ffffff" if not i else t["ink"], 3), x=x, y=y)
+    tap = s.a({"0,8": "transform:scale(1)", "10": "transform:scale(.92)", "13,100": "transform:scale(1)"})
+    o += s.g(s.rect(-46, -17, 92, 34, 17, red) + s.text(0, 5, "Request", 15, 700, "#ffffff", "middle"), tap, 69, 190)
+    o += s.g(s.circ(0, 0, 18, "none", red, 3), s.a({"0,9": "transform:scale(.6);opacity:0", "10": "transform:scale(.8);opacity:1", "17,100": "transform:scale(2.4);opacity:0"}), 69, 190, extra='opacity="0"')
+    o += s.g(s.text(69, 231, "On the way", 14, 700, t["good"], "middle"), s.show(60, 97))
+    # what the operator sees
+    c = s.rect(0, 0, 190, 98, 12, t["panel"], t["line"]) + s.text(14, 25, "Ambulance request", 15, 700) + s.text(14, 46, "Plan A: there in 4 min", 14, 400, t["mute"])
+    c += s.rect(14, 58, 162, 30, 8, t["ac"]) + s.text(95, 78, "Approve", 15, 700, t["on"], "middle")
+    ok = s.rect(14, 58, 162, 30, 8, t["good"]) + s.text(95, 78, "Approved", 15, 700, t["on"], "middle")
+    c += s.g(ok, s.show(50, 100, fade=1))
+    cur = s.path("M0 0V20L5 15L9 24L13 22L9 14H16Z", t["panel"], 1.5, t["ink"])
+    c += s.g(cur, s.a({"0,34": "transform:translate(60px,70px);opacity:0", "37": "opacity:1", "46,54": "transform:translate(0,0);opacity:1", "58,100": "transform:translate(0,0);opacity:0"}, ease="ease-in-out"), 134, 72, extra='opacity="0"')
+    o += s.g(c, s.show(24, 97), 160, 20)
+    return o
+
+
 def medguard(s):
     t = s.t
     red, wood = "#c8262d", "#f4f1ec"
